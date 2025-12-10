@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Univers de la Formule 1</title>
+    <style>
+        /* Reset et base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #e10600;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+            padding: 0.5rem;
+            background-color: #333;
+        }
+
+        nav ul li {
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+            padding: 0.5rem;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700;
+            background-color: #e10600;
+            border-radius: 4px;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+        }
+
+        h2 {
+            color: #e10600;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 2px solid #e10600;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: #333;
+            margin: 1rem 0 0.5rem;
+            font-size: 1.4rem;
+            color: #e10600;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .histoire-section, .reglement-section, .ecurie, .pilote, .circuit, .tech-section, .impact-section {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 4px solid #e10600;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>L'Univers de la Formule 1</h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#histoire">Histoire</a></li>
+                <li><a href="#reglements">Règlements</a></li>
+                <li><a href="#ecuries">Écuries</a></li>
+                <li><a href="#pilotes">Pilotes</a></li>
+                <li><a href="#circuits">Circuits</a></li>
+                <li><a href="#technologie">Technologie</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#controverses">Controverses</a></li>
+                <li><a href="#avenir">Avenir</a></li>
+                <li><a href="#ressources">Ressources</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>🏁 Accueil</h2>
+            <p>
+                La Formule 1 est la catégorie reine du sport automobile. Née en 1950, elle combine vitesse, technologie de pointe et stratégies complexes. Les pilotes y sont parmi les meilleurs au monde, les écuries parmi les plus innovantes, et chaque course attire des millions de fans. Ce site te propose de découvrir l’histoire complète de la F1, les règles qui la régissent, ses grandes équipes, ses pilotes légendaires et surtout l’impact immense que ce sport a eu sur le monde entier.
+            </p>
+        </section>
+
+        <section id="histoire">
+            <h2>📜 Histoire de la Formule 1</h2>
+            <div class="histoire-section">
+                <h3>2.1. Avant la F1 (1900–1949)</h3>
+                <p>Avant l’arrivée officielle de la F1, les constructeurs européens organisaient déjà des courses appelées Grand Prix. Ces compétitions opposaient les premiers véhicules conçus pour être les plus rapides possibles. Dans les années 1920 et 1930, les voitures devenaient de plus en plus puissantes mais la sécurité était quasiment inexistante. C’est durant cette période que naît la FIA, l’organisation internationale qui allait plus tard créer le championnat du monde.</p>
+            </div>
+            <div class="histoire-section">
+                <h3>2.2. Les débuts (1950–1959)</h3>
+                <p>En 1950, la FIA lance la première saison officielle du Championnat du Monde de Formule 1. Les voitures étaient simples, légères, et les pilotes risquaient leur vie à chaque course. Des légendes comme Giuseppe Farina, Juan Manuel Fangio ou Alberto Ascari dominent la décennie. Les circuits historiques comme Silverstone et Monza deviennent immédiatement des lieux mythiques. Ferrari, déjà présente, pose les bases de son histoire.</p>
+            </div>
+            <div class="histoire-section">
+                <h3>2.3. L’ère des révolutions techniques (1960–1979)</h3>
+                <p>Les années 60 et 70 bouleversent tout : apparition des ailerons, introduction de la monocoque en aluminium, développement de l’aérodynamique, pneus slicks. Colin Chapman, patron de Lotus, révolutionne le sport avec des idées audacieuses. Mais la sécurité reste catastrophique : les accidents mortels sont nombreux. L’une des rivalités les plus célèbres apparaît dans les années 70 : Niki Lauda vs James Hunt.</p>
+            </div>
+            <div class="histoire-section">
+                <h3>2.4. L’ère moderne (1980–1999)</h3>
+                <p>Cette période est marquée par : la technologie turbo, l’électronique embarquée, la télémétrie, l’arrivée de moteurs de plus de 1000 chevaux. Les duels Prost vs Senna deviennent légendaires. Après l’accident tragique d’Ayrton Senna en 1994, la sécurité devient la priorité absolue. À la fin des années 90, Michael Schumacher et Ferrari se préparent à une domination historique.</p>
+            </div>
+            <div class="histoire-section">
+                <h3>2.5. L’ère hybride (2000–aujourd’hui)</h3>
+                <p>Les années 2000 voient la domination Ferrari (2000–2004), puis la montée de Renault, McLaren et Red Bull. En 2014, la F1 adopte les moteurs V6 hybrides turbo, combinant puissance et récupération d’énergie. Mercedes domine outrageusement avec Lewis Hamilton, tandis que Red Bull revient au sommet avec Max Verstappen à partir de 2021. En 2022, une nouvelle réglementation réintroduit l’effet de sol, qui redéfinit l’aérodynamique moderne.</p>
+            </div>
+        </section>
+
+        <section id="reglements">
+            <h2>📋 Les Règlements de la F1</h2>
+            <div class="reglement-section">
+                <h3>3.1. Règlement sportif</h3>
+                <p>Un week-end de F1 comprend : Essais libres (EL1, EL2, EL3), Qualifications (Q1, Q2, Q3), Course le dimanche, Sprint certains week-ends. Les points vont du 1er (25 points) au 10e (1 point). Les pilotes peuvent recevoir des pénalités : secondes ajoutées, passage par les stands, recul sur la grille, disqualification. Le budget est strictement limité pour réduire les écarts entre écuries.</p>
+            </div>
+            <div class="reglement-section">
+                <h3>3.2. Règlement technique</h3>
+                <p>Chaque voiture doit respecter des centaines de règles : Le moteur est un V6 hybride 1.6L, Poids minimum fixé, Une aérodynamique très encadrée : ailerons, plancher, diffuseur, Pneus fournis par un seul constructeur, Systèmes ERS pour récupérer l’énergie au freinage. La FIA impose régulièrement des tests pour vérifier que la voiture n’est ni trop flexible ni trop légère.</p>
+            </div>
+            <div class="reglement-section">
+                <h3>3.3. Règlement sécurité</h3>
+                <p>La sécurité est devenue essentielle : Le halo protège la tête des pilotes, Combinaisons et gants ignifugés, Crash tests extrêmes avant chaque saison, Drapeaux de course pour signaler le danger, Voiture de sécurité si nécessaire, Procédures spéciales en conditions dangereuses.</p>
+            </div>
+        </section>
+
+        <section id="ecuries">
+            <h2>🏎️ Les Grandes Écuries</h2>
+            <div class="ecurie">
+                <h3>Ferrari</h3>
+                <p>Fondée en 1950, c’est l’écurie la plus ancienne. Elle possède une histoire mythique, de nombreux titres pilotes et constructeurs, et une identité unique. Pilotes légendaires : Schumacher, Lauda, Alonso, Vettel.</p>
+            </div>
+            <div class="ecurie">
+                <h3>Mercedes</h3>
+                <p>Domination totale entre 2014 et 2020 avec les moteurs hybrides. Lewis Hamilton y devient septuple champion du monde.</p>
+            </div>
+            <div class="ecurie">
+                <h3>Red Bull Racing</h3>
+                <p>Entrée en 2005, devenue une puissance absolue à partir de 2010 grâce à Adrian Newey et Sebastian Vettel. Aujourd’hui, Max Verstappen y domine.</p>
+            </div>
+            <div class="ecurie">
+                <h3>McLaren</h3>
+                <p>Grande équipe historique des années 80 et 90. A vu passer Prost, Senna, Hamilton.</p>
+            </div>
+            <div class="ecurie">
+                <h3>Williams</h3>
+                <p>Autre géant historique, dominant dans les années 90. Connue pour son génie technique.</p>
+            </div>
+            <div class="ecurie">
+                <h3>Alpine / Renault</h3>
+                <p>Championne en 2005 et 2006 avec Fernando Alonso. Représente la France avec fierté.</p>
+            </div>
+        </section>
+
+        <section id="pilotes">
+            <h2>🏆 Les Pilotes Légendaires</h2>
+            <div class="pilote">
+                <h3>Juan Manuel Fangio</h3>
+                <p>Maîtrise totale dans les années 50, 5 titres.</p>
+            </div>
+            <div class="pilote">
+                <h3>Ayrton Senna</h3>
+                <p>Génie naturel, pilote le plus respecté de l’histoire.</p>
+            </div>
+            <div class="pilote">
+                <h3>Alain Prost</h3>
+                <p>Le “Professeur”, roi de la stratégie.</p>
+            </div>
+            <div class="pilote">
+                <h3>Michael Schumacher</h3>
+                <p>7 titres mondiaux, domination absolue chez Ferrari.</p>
+            </div>
+            <div class="pilote">
+                <h3>Lewis Hamilton</h3>
+                <p>7 titres, records de victoires.</p>
+            </div>
+            <div class="pilote">
+                <h3>Sebastian Vettel</h3>
+                <p>4 titres consécutifs avec Red Bull.</p>
+            </div>
+            <div class="pilote">
+                <h3>Max Verstappen</h3>
+                <p>Pilote moderne le plus dominant depuis 2021.</p>
+            </div>
+        </section>
+
+        <section id="circuits">
+            <h2>🏁 Les Circuits</h2>
+            <div class="circuit">
+                <h3>Circuits historiques</h3>
+                <p>Monza : temple de la vitesse, Silverstone : berceau de la F1, Spa-Francorchamps : Eau Rouge, virage mythique.</p>
+            </div>
+            <div class="circuit">
+                <h3>Circuits urbains</h3>
+                <p>Monaco : glamour et précision, Bakou : ultra rapide dans les rues, Singapour : première course nocturne.</p>
+            </div>
+            <div class="circuit">
+                <h3>Circuits modernes</h3>
+                <p>Bahreïn, Austin (COTA), Qatar. Chaque circuit possède : nombre de virages, longueur, zones DRS, histoire unique.</p>
+            </div>
+        </section>
+
+        <section id="technologie">
+            <h2>💡 Technologie en F1</h2>
+            <div class="tech-section">
+                <h3>7.1. Aérodynamique</h3>
+                <p>L’air est utilisé pour coller la voiture au sol. Ailerons, diffuseur, plancher, effet de sol : tout sert à maximiser l’adhérence et la vitesse.</p>
+            </div>
+            <div class="tech-section">
+                <h3>7.2. Puissance</h3>
+                <p>Les moteurs hybrides combinent : un moteur thermique, deux systèmes de récupération d’énergie (MGU-K et MGU-H).</p>
+            </div>
+            <div class="tech-section">
+                <h3>7.3. Matériaux</h3>
+                <p>Les châssis sont fabriqués en carbone, ultra léger et très résistant.</p>
+            </div>
+            <div class="tech-section">
+                <h3>7.4. Données</h3>
+                <p>La télémétrie permet d’analyser en temps réel : pneus, carburant, équilibre de la voiture, vitesse, freinage.</p>
+            </div>
+        </section>
+
+        <section id="impact">
+            <h2>🌍 L'Impact de la F1 sur le Monde</h2>
+            <div class="impact-section">
+                <h3>8.1. Innovations arrivées dans les voitures de route</h3>
+                <p>La F1 a permis de créer ou d'améliorer : ABS, ESP, Turbos, Freins carbone, Systèmes hybrides, Aérodynamique moderne. Les voitures quotidiennes sont plus sûres grâce à elle.</p>
+            </div>
+            <div class="impact-section">
+                <h3>8.2. Impact économique</h3>
+                <p>Des milliers d’emplois dans les écuries, Tourisme des Grands Prix, Partenariats entre marques et constructeurs, Technologies réutilisées dans l’aérospatial et la défense.</p>
+            </div>
+            <div class="impact-section">
+                <h3>8.3. Impact culturel</h3>
+                <p>La F1 inspire : films (Senna, Rush, Ferrari), jeux vidéo, simulateurs, communautés de fans dans le monde entier. Les rivalités iconiques (Senna/Prost, Hamilton/Verstappen) sont devenues des légendes modernes.</p>
+            </div>
+            <div class="impact-section">
+                <h3>8.4. Impact écologique</h3>
+                <p>La F1 évolue vers : des carburants synthétiques, une réduction de l’empreinte carbone, des moteurs ultra efficaces, un changement complet en 2026.</p>
+            </div>
+        </section>
+
+        <section id="controverses">
+            <h2>⚠️ Les Controverses</h2>
+            <p>La F1 a traversé plusieurs crises : accidents mortels dans les années 60–70, Crashgate (2008), Spygate (2007), décisions polémiques lors du GP Abu Dhabi 2021, coûts énormes pour participer. Malgré cela, la FIA améliore constamment règles et sécurité.</p>
+        </section>
+
+        <section id="avenir">
+            <h2>🚀 L'Avenir de la F1</h2>
+            <p>La F1 prépare une transformation majeure : moteurs 2026 plus simples et plus écologiques, carburants 100% durables, IA pour la stratégie et la simulation, peut-être de nouvelles équipes, réduction de l’impact environnemental. L’objectif : rester la discipline la plus avancée du monde.</p>
+        </section>
+
+        <section id="ressources">
+            <h2>📚 Ressources</h2>
+            <p>Calendrier des Grands Prix, Livres : “Senna”, “Schumacher”, “The Mechanic”, “The Art of War F1”, Films et séries : Drive to Survive, Fangio, Rush, Chaînes YouTube : Formula 1, ChainBear, Driver61.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - L'Univers de la Formule 1</p>
+    </footer>
+</body>
+</html>
